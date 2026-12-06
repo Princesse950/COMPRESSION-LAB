@@ -66,7 +66,7 @@ Les fichiers Python de l'application sont disponibles dans ce dépôt.
 
 ## Documentation PDF
 
-[Consulter le rapport complet au format PDF](docs/rapport.pdf)
+[Consulter le rapport complet au format PDF](testcompression.pdf)
 
 ## Installation
 
